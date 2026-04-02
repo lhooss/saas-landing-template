@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --c-primary: #2563EB;
+  --c-primary-dark: #1D4ED8;
+  --c-primary-light: #DBEAFE;
+  --c-accent: #7C3AED;
+}
+
+[data-theme="green"] {
+  --c-primary: #059669;
+  --c-primary-dark: #047857;
+  --c-primary-light: #D1FAE5;
+  --c-accent: #0D9488;
+}
+
+[data-theme="purple"] {
+  --c-primary: #7C3AED;
+  --c-primary-dark: #6D28D9;
+  --c-primary-light: #EDE9FE;
+  --c-accent: #EC4899;
+}
+
+[data-theme="orange"] {
+  --c-primary: #EA580C;
+  --c-primary-dark: #C2410C;
+  --c-primary-light: #FFF7ED;
+  --c-accent: #DC2626;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.animate-modal-in {
+  animation: modalIn 0.3s ease;
+}
